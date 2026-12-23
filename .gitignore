@@ -1,0 +1,80 @@
+# ==============================================================================
+# ProcureX Root .gitignore (GitHub & Vercel Ready)
+# ==============================================================================
+
+# --- Environment Variables, API Keys & Secrets ---
+.env
+.env.*
+!.env.example
+!*/.env.example
+*.env
+*.pem
+*.key
+*.crt
+secrets.*
+credentials.*
+
+# --- Raw Datasets & Private / Large Supplier Records ---
+# Kept locally on disk; excluded from GitHub to protect supplier records
+# and avoid hitting GitHub's 100 MB single-file limit (DataCo is ~95.9 MB).
+dataset/
+datasets/
+
+# --- Python Virtual Environments & Caches ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- Trained ML/DL Model Artifacts & Generated Reports ---
+backend/artifacts/models/*
+!backend/artifacts/models/.gitkeep
+backend/artifacts/reports/*
+!backend/artifacts/reports/.gitkeep
+*.keras
+*.h5
+*.joblib
+*.pkl
+
+# --- Node / Frontend / Vercel ---
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+dist/
+dist-ssr/
+.vercel/
+*.local
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# --- Local Databases & Temp Files ---
+*.db
+*.sqlite
+*.sqlite3
+*.log
+*.tmp
+*.temp
+tmp/
+temp/
+
+# --- IDEs & Operating System Files ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db

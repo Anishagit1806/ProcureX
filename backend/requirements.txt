@@ -1,0 +1,49 @@
+# ==============================================================================
+# ProcureX Backend Dependencies
+# ==============================================================================
+# IMPORTANT (Python Version Note):
+# TensorFlow and SHAP wheels typically lag behind the newest Python release.
+# For full ML/DL compatibility (especially TensorFlow/Keras LSTM + SHAP),
+# Python 3.11 or 3.12 is strongly recommended in the virtual environment.
+# ==============================================================================
+
+# --- Web Framework & API ---
+fastapi>=0.115.0,<1.0.0
+uvicorn[standard]>=0.32.0,<1.0.0
+pydantic>=2.9.0,<3.0.0
+pydantic-settings>=2.6.0,<3.0.0
+python-dotenv>=1.0.1,<2.0.0
+python-multipart>=0.0.12,<1.0.0
+httpx>=0.27.0,<1.0.0
+
+# --- Database (PostgreSQL + SQLAlchemy) ---
+SQLAlchemy>=2.0.35,<3.0.0
+psycopg2-binary>=2.9.9,<3.0.0
+alembic>=1.13.3,<2.0.0
+
+# --- Data Engineering ---
+pandas>=2.2.3,<3.0.0
+numpy>=1.26.4,<2.2.0
+openpyxl>=3.1.5,<4.0.0
+scipy>=1.14.0,<2.0.0
+
+# --- Machine Learning ---
+scikit-learn>=1.5.2,<2.0.0
+xgboost>=2.1.1,<3.0.0
+joblib>=1.4.2,<2.0.0
+
+# --- Deep Learning (LSTM) ---
+# Requires Python 3.9–3.12 on Windows for official PyPI wheels.
+tensorflow>=2.17.0,<2.19.0
+
+# --- Explainable AI ---
+shap>=0.46.0,<1.0.0
+
+# --- Reporting & Exports ---
+reportlab>=4.2.5,<5.0.0
+
+# --- Scheduling & Utilities ---
+APScheduler>=3.10.4,<4.0.0
+
+# --- Testing ---
+pytest>=8.3.3,<9.0.0
