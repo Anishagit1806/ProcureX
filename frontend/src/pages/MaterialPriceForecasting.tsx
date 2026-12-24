@@ -32,7 +32,7 @@ export function MaterialPriceForecasting({ backendOnline }: { backendOnline: boo
   const [horizon, setHorizon] = useState<number>(3)
   const [mlResult, setMlResult] = useState<CommodityForecastResult | null>(null)
   const [loading, setLoading] = useState(false)
-  const [error, setError] = useState<string | null>(null)
+  const [, setError] = useState<string | null>(null)
 
   const meta = realData.commodities.meta.columns[selected]
   const rawSeries = realData.commodities.series[selected]

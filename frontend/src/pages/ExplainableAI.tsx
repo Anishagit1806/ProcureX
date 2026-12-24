@@ -12,7 +12,6 @@ import {
 } from 'recharts'
 import { BrainCircuit, Info } from 'lucide-react'
 import { Badge, RiskBadge } from '../components/Badge'
-import { DataNotice } from '../components/DataNotice'
 import { realData } from '../services/dataStore'
 import { rankSuppliers } from '../utils/analytics'
 
@@ -150,7 +149,7 @@ export function ExplainableAI({ backendOnline }: { backendOnline: boolean }) {
         Actual XGBoost prediction explained using native TreeSHAP contributions
       </p>
     </div>
-    <Badge variant="success">GENUINE MODEL EXPLANATION</Badge>
+    <Badge variant="teal">GENUINE MODEL EXPLANATION</Badge>
   </div>
 
   {shapLoading && (

@@ -11,7 +11,6 @@ import {
   YAxis,
 } from 'recharts'
 import { Badge, RiskBadge } from '../components/Badge'
-import { DataNotice } from '../components/DataNotice'
 import { realData } from '../services/dataStore'
 import { rankSuppliers, type SupplierWeights } from '../utils/analytics'
 import { formatCurrency } from '../utils/format'

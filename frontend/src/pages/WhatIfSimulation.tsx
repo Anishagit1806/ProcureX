@@ -11,7 +11,6 @@ import {
 } from 'recharts'
 import { AlertTriangle, FlaskConical, ShieldAlert, TrendingUp } from 'lucide-react'
 import { Badge } from '../components/Badge'
-import { DataNotice } from '../components/DataNotice'
 import { KpiCard } from '../components/KpiCard'
 import { realData } from '../services/dataStore'
 import { computeHistoricalBaselines, runMonteCarloSimulation } from '../utils/analytics'

@@ -1,7 +1,6 @@
 import { useMemo, useState } from 'react'
 import { AlertCircle, CheckCircle2, Compass, ShieldCheck, ThumbsUp } from 'lucide-react'
 import { Badge, RiskBadge } from '../components/Badge'
-import { DataNotice } from '../components/DataNotice'
 import { realData } from '../services/dataStore'
 import { computeHistoricalBaselines, rankSuppliers } from '../utils/analytics'
 import { formatCurrency } from '../utils/format'

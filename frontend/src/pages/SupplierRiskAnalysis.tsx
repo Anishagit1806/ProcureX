@@ -11,7 +11,6 @@ import {
   YAxis,
 } from 'recharts'
 import { Badge, RiskBadge } from '../components/Badge'
-import { DataNotice } from '../components/DataNotice'
 import { KpiCard } from '../components/KpiCard'
 import { realData } from '../services/dataStore'
 import { formatCurrency, formatNumber } from '../utils/format'
