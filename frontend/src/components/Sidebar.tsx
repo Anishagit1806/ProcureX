@@ -12,6 +12,7 @@ import {
   ShieldAlert,
   TrendingUp,
   X,
+  Truck,
 } from 'lucide-react'
 import type { PageId } from '../types'
 
@@ -25,6 +26,7 @@ interface NavItem {
 export const NAV_ITEMS: NavItem[] = [
   { id: 'dashboard', label: 'Executive Dashboard', group: 'Overview', icon: LayoutDashboard },
   { id: 'forecasting', label: 'Material Price Forecasting', group: 'Predict', icon: TrendingUp },
+  {id: 'shipment-risk-prediction',label: 'Shipment Risk Prediction',group: 'Predict',icon: Truck},
   { id: 'supplier-risk', label: 'Supplier Risk Analysis', group: 'Predict', icon: ShieldAlert },
   { id: 'supplier-comparison', label: 'Supplier Comparison', group: 'Recommend', icon: GitCompare },
   { id: 'decision-engine', label: 'Decision Engine', group: 'Recommend', icon: Compass },

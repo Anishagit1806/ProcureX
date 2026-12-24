@@ -1,5 +1,5 @@
 import axios from 'axios'
-import type { BackendHealth } from '../types'
+import type { BackendHealth, ShipmentRiskResult, CommodityForecastResult, CommodityKey, ShipmentRiskSampleResponse } from '../types'
 
 export const API_BASE_URL =
   import.meta.env.VITE_API_BASE_URL || 'http://localhost:8000'
@@ -36,4 +36,32 @@ export async function tryFetchEndpoint<T>(path: string): Promise<T | null> {
   } catch {
     return null
   }
+}
+export async function predictShipmentRisk(
+  payload: Record<string, string | number>
+): Promise<ShipmentRiskResult> {
+  const response = await apiClient.post<ShipmentRiskResult>(
+    '/api/ml/shipment-risk',
+    payload
+  )
+  return response.data
+}
+
+export async function fetchCommodityForecast(
+  commodity: CommodityKey,
+  horizon: number
+): Promise<CommodityForecastResult> {
+  const response = await apiClient.get<CommodityForecastResult>(
+    '/api/ml/commodity-forecast',
+    { params: { commodity, horizon }, timeout: 15000 }
+  )
+  return response.data
+}
+
+export async function fetchShipmentRiskSample(index = 0): Promise<ShipmentRiskSampleResponse> {
+  const response = await apiClient.get<ShipmentRiskSampleResponse>(
+    '/api/ml/shipment-risk/sample',
+    { params: { index }, timeout: 15000 }
+  )
+  return response.data
 }

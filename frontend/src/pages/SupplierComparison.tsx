@@ -54,11 +54,7 @@ export function SupplierComparison() {
 
   return (
     <div className="space-y-6">
-      <DataNotice variant="info" title="Multi-Criteria Supplier Ranking">
-        Suppliers are evaluated using configurable normalized weights across Unit Price, On-Time
-        Delivery Rate, Risk Score (heuristic from real CSV), and Delay Reliability. Quality ratings
-        are omitted because `suppliers.csv` does not include a quality column.
-      </DataNotice>
+    
 
       {/* Weight Controls */}
       <div className="bg-white border border-slate-200 rounded-xl p-5 shadow-xs space-y-4">

@@ -53,13 +53,6 @@ export function DecisionEngine() {
 
   return (
     <div className="space-y-6">
-      <DataNotice variant="warning" title="Decision Engine Mode">
-        Integrates real World Bank historical price baselines, real `suppliers.csv` &amp;
-        `purchase_orders.csv` unit prices, heuristic risk scores, and your budget constraint.
-        Note: `suppliers.csv` maps Aluminum/Copper/Steel under the <strong>Metal</strong> category.
-        Once Stage 4 ML models are connected via FastAPI, forecasted prices &amp; ML risk scores
-        automatically replace the baseline inputs.
-      </DataNotice>
 
       {/* Input Panel */}
       <div className="bg-white border border-slate-200 rounded-xl p-5 shadow-xs">

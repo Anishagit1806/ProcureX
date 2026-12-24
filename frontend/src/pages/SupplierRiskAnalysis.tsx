@@ -69,14 +69,7 @@ export function SupplierRiskAnalysis() {
 
   return (
     <div className="space-y-6">
-      <DataNotice variant="warning" title="Dataset Limitation & Risk Scoring Note">
-        Supplier risk levels (`Low`, `Medium`, `High`) and delivery delay rates come directly from
-        your real `suppliers.csv` &amp; `deliveries.csv` files. The numeric risk score (0–100) is a
-        transparent heuristic combining `Risk_Level` and observed late-delivery rate — NOT a trained
-        Random Forest or XGBoost classifier output yet (those models train in Stage 4). Financial
-        and quality ratings are not present in the source CSV and are never fabricated.
-      </DataNotice>
-
+    
       <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4">
         <KpiCard
           title="High-Risk Suppliers"

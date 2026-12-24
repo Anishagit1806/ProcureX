@@ -10,6 +10,7 @@ export type PageId =
   | 'purchase-orders'
   | 'monitoring'
   | 'reports'
+  | 'shipment-risk-prediction'
 
 export type CommodityKey = 'Aluminum' | 'Copper' | 'Steel' | 'Rubber'
 
@@ -133,4 +134,42 @@ export interface BackendHealth {
   dataset_dir_exists: boolean
   database_configured: boolean
   twelve_data_configured: boolean
+  ml_model_loaded?: boolean
+  commodity_model_loaded?: boolean
+}
+
+export interface ShipmentRiskResult {
+  prediction: string
+  risk_probability: number
+  threshold: number
+  model: string
+  dataset: string
+  validation_auc: number
+}
+
+
+export interface CommodityForecastResult {
+  commodity: CommodityKey
+  model: string
+  dataset: string
+  target: string
+  unit: string
+  last_observed_period: string
+  latest_observed_price: number
+  horizon_months: number
+  forecasts: { period: string; price: number; step: number }[]
+  evaluation: {
+    mae: number
+    rmse: number
+    mape: number
+    train_rows: number
+    holdout_rows: number
+    split: string
+  }
+}
+
+export interface ShipmentRiskSampleResponse {
+  record_index: number
+  record: Record<string, string | number | null>
+  result: ShipmentRiskResult
 }

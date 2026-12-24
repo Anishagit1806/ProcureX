@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import {
   Bar,
   BarChart,
@@ -16,8 +16,77 @@ import { DataNotice } from '../components/DataNotice'
 import { realData } from '../services/dataStore'
 import { rankSuppliers } from '../utils/analytics'
 
+interface ShapFeature {
+  feature: string
+  shap_value: number
+  impact: string
+}
+
+interface ShipmentExplanation {
+  prediction: string
+  risk_probability: number
+  explainability: {
+    method: string
+    base_value: number
+    explained_probability: number
+    contribution_scale: string
+    top_features: ShapFeature[]
+    total_features_explained: number
+  }
+}
+
 export function ExplainableAI({ backendOnline }: { backendOnline: boolean }) {
   const [selectedId, setSelectedId] = useState(realData.suppliers[0]?.supplier_id ?? '')
+  const [shipmentResult, setShipmentResult] =
+  useState<ShipmentExplanation | null>(null)
+
+  const [shapLoading, setShapLoading] = useState(false)
+  const [shapError, setShapError] = useState('')
+
+  useEffect(() => {
+    if (!backendOnline) return
+
+    let active = true
+
+    const loadExplanation = async () => {
+    setShapLoading(true)
+    setShapError('')
+
+    try {
+      const response = await fetch(
+        'http://127.0.0.1:8000/api/ml/shipment-risk/sample?index=0'
+      )
+
+      if (!response.ok) {
+        throw new Error(`API returned ${response.status}`)
+      }
+
+      const data = await response.json()
+
+      if (active) {
+        if (!data.result?.explainability) {
+          throw new Error('SHAP explanation missing from API response.')
+        }
+
+        setShipmentResult(data.result)
+      }
+    } catch (error) {
+      if (active) {
+        setShapError(
+          error instanceof Error ? error.message : 'Unable to load SHAP results.'
+        )
+      }
+    } finally {
+      if (active) setShapLoading(false)
+    }
+  }
+
+  loadExplanation()
+
+  return () => {
+    active = false
+  }
+}, [backendOnline])
 
   const supplier = useMemo(
     () => realData.suppliers.find((s) => s.supplier_id === selectedId) ?? realData.suppliers[0],
@@ -71,11 +140,104 @@ export function ExplainableAI({ backendOnline }: { backendOnline: boolean }) {
 
   return (
     <div className="space-y-6">
-      <DataNotice variant="warning" title="Important Honesty Notice — SHAP Status">
-        {backendOnline
-          ? 'Connected to FastAPI. Real SHAP TreeExplainer values activate once Stage 4 XGBoost/Random Forest models are trained and saved.'
-          : 'True SHAP (Shapley Additive Explanations) requires the trained XGBoost / Random Forest backend models (Stages 4 & 6). Per strict scientific honesty rules, the chart below is labeled as **Rule-Based Decision Factor Contributions** (relative to commodity peer averages) — NOT SHAP output.'}
-      </DataNotice>
+      <div className="bg-white border border-teal-200 rounded-xl p-5 shadow-xs space-y-4">
+  <div className="flex flex-wrap items-center justify-between gap-3">
+    <div>
+      <h3 className="text-base font-semibold text-[#0f2744]">
+        Shipment Risk — SHAP Explainability
+      </h3>
+      <p className="text-xs text-slate-500 mt-1">
+        Actual XGBoost prediction explained using native TreeSHAP contributions
+      </p>
+    </div>
+    <Badge variant="success">GENUINE MODEL EXPLANATION</Badge>
+  </div>
+
+  {shapLoading && (
+    <p className="text-sm text-slate-500">Loading prediction and SHAP values...</p>
+  )}
+
+  {shapError && (
+    <p className="text-sm text-rose-600">{shapError}</p>
+  )}
+
+  {shipmentResult && (
+    <>
+      <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+        <div className="bg-slate-50 rounded-lg p-3">
+          <p className="text-xs text-slate-500">Prediction</p>
+          <p className="font-semibold text-sm text-[#0f2744] mt-1">
+            {shipmentResult.prediction}
+          </p>
+        </div>
+
+        <div className="bg-slate-50 rounded-lg p-3">
+          <p className="text-xs text-slate-500">Late-delivery probability</p>
+          <p className="font-semibold text-xl text-[#0f2744] mt-1">
+            {shipmentResult.risk_probability}%
+          </p>
+        </div>
+
+        <div className="bg-slate-50 rounded-lg p-3">
+          <p className="text-xs text-slate-500">Features explained</p>
+          <p className="font-semibold text-xl text-[#0f2744] mt-1">
+            {shipmentResult.explainability.total_features_explained}
+          </p>
+        </div>
+      </div>
+
+      <div>
+        <h4 className="text-sm font-semibold text-[#0f2744] mb-1">
+          Top 10 Feature Contributions
+        </h4>
+        <p className="text-xs text-slate-500 mb-3">
+          Positive values increase model output; negative values reduce it.
+          Contributions are measured in log-odds.
+        </p>
+
+        <div className="h-80">
+          <ResponsiveContainer width="100%" height="100%">
+            <BarChart
+              data={shipmentResult.explainability.top_features}
+              layout="vertical"
+              margin={{ top: 5, right: 25, left: 20, bottom: 5 }}
+            >
+              <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" />
+              <XAxis type="number" tick={{ fontSize: 10 }} />
+              <YAxis
+                type="category"
+                dataKey="feature"
+                width={190}
+                tick={{ fontSize: 10 }}
+              />
+              <ReferenceLine x={0} stroke="#0f2744" />
+              <Tooltip
+                formatter={(value: number) => [
+                  value.toFixed(6),
+                  'SHAP contribution'
+                ]}
+              />
+              <Bar dataKey="shap_value" radius={[0, 4, 4, 0]}>
+                {shipmentResult.explainability.top_features.map((f, index) => (
+                  <Cell
+                    key={index}
+                    fill={f.shap_value > 0 ? '#e11d48' : '#0d9488'}
+                  />
+                ))}
+              </Bar>
+            </BarChart>
+          </ResponsiveContainer>
+        </div>
+      </div>
+
+      <div className="border-t border-slate-100 pt-3 text-xs text-slate-500">
+        Explanation method: {shipmentResult.explainability.method}.
+        Base value: {shipmentResult.explainability.base_value.toFixed(4)}.
+        This is a model explanation, not a causal analysis.
+      </div>
+    </>
+  )}
+</div>
 
       <div className="bg-white border border-slate-200 rounded-xl p-5 shadow-xs flex flex-wrap items-center justify-between gap-4">
         <div className="flex items-center gap-2.5">

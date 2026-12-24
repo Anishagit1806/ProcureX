@@ -41,10 +41,13 @@ backend/artifacts/models/*
 !backend/artifacts/models/.gitkeep
 backend/artifacts/reports/*
 !backend/artifacts/reports/.gitkeep
+backend/artifacts/processed/
+backend/artifacts/evaluation/
 *.keras
 *.h5
 *.joblib
 *.pkl
+*.npz
 
 # --- Node / Frontend / Vercel ---
 node_modules/

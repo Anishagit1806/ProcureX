@@ -14,6 +14,7 @@ import { SupplierRiskAnalysis } from './pages/SupplierRiskAnalysis'
 import { WhatIfSimulation } from './pages/WhatIfSimulation'
 import { checkBackendHealth } from './services/api'
 import type { BackendHealth, PageId } from './types'
+import { ShipmentRiskPrediction } from './pages/ShipmentRiskPrediction'
 
 export default function App() {
   const [activePage, setActivePage] = useState<PageId>('dashboard')
@@ -65,6 +66,8 @@ export default function App() {
         )
       case 'reports':
         return <Reports />
+      case 'shipment-risk-prediction':
+        return <ShipmentRiskPrediction />
       default:
         return <ExecutiveDashboard onNavigate={setActivePage} />
     }

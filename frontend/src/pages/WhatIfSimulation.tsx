@@ -65,12 +65,7 @@ export function WhatIfSimulation() {
 
   return (
     <div className="space-y-6">
-      <DataNotice variant="warning" title="Probabilistic Monte Carlo Simulation (Client-Side)">
-        Runs 1,000 reproducible Monte Carlo trials combining your chosen price shock, historical
-        24-month World Bank commodity volatility ({wbVol}%), supplier disruption probability, and
-        backup supplier price premium. Clearly distinguishes historical volatility from simulated
-        what-if assumptions.
-      </DataNotice>
+
 
       {/* Scenario Controls */}
       <div className="bg-white border border-slate-200 rounded-xl p-5 shadow-xs space-y-5">
