@@ -1,0 +1,315 @@
+feature,gain
+Days for shipment (scheduled),1928.81005859375
+Shipping Mode_Standard Class,1102.694580078125
+Shipping Mode_First Class,585.2019653320312
+Shipping Mode_Second Class,172.7146453857422
+Shipping Mode_Same Day,124.24628448486328
+Type_TRANSFER,107.46456909179688
+Market_LATAM,24.214340209960938
+Order State_Chiriquí,21.491954803466797
+Order State_Heilongjiang,21.05258560180664
+Order State_Uttar Pradesh,20.969812393188477
+Order Region_Central Asia,20.910446166992188
+Type_DEBIT,20.836349487304688
+Order State_Massachusetts,20.574527740478516
+Order Country_Indonesia,20.53835678100586
+Order Country_Países Bajos,20.03582763671875
+Order Region_Northern Europe,19.824642181396484
+Order State_Guanajuato,19.819984436035156
+Order Country_Cuba,19.582979202270508
+Order Country_Marruecos,18.98169708251953
+Order State_Jilin,18.94798469543457
+Order State_Tokio,18.94337272644043
+Order State_Duarte,18.633150100708008
+Order State_Fars,18.54151725769043
+Order State_Bogotá,18.33348274230957
+Order Country_Japón,17.905637741088867
+Order Country_Malasia,17.84515953063965
+Order State_Ontario,17.824092864990234
+Order State_Bolívar,17.80021095275879
+Order State_Apulia,17.496044158935547
+Order Country_Egipto,17.087018966674805
+Order Country_Angola,17.056406021118164
+Order Region_Caribbean,16.87143325805664
+Order Region_East of USA,16.777360916137695
+Order State_Michigan,16.71824836730957
+Order Region_West Asia,16.6146240234375
+Order State_Silesia,16.32642936706543
+Order State_Piamonte,16.315807342529297
+Order State_Santo Domingo,16.30950164794922
+Order Country_Kenia,16.21794891357422
+Order State_Escuintla,16.17664909362793
+Order Region_South America,16.174222946166992
+Order State_Ancash,16.1630916595459
+Type_CASH,16.16245460510254
+Order State_Victoria,16.075143814086914
+Order Region_Southern Africa,16.02399253845215
+Order State_Flanders Oriental,15.959176063537598
+Order State_Limburgo,15.932538986206055
+Order Country_Polonia,15.872234344482422
+Order State_Cross River,15.867950439453125
+Order State_Quintana Roo,15.802437782287598
+Order State_Nueva York,15.781567573547363
+Order State_Nueva Jersey,15.73169231414795
+Order State_Java Occidental,15.626138687133789
+Order Country_Zambia,15.619190216064453
+Order State_Budapest,15.544041633605957
+Order State_Tamaulipas,15.536225318908691
+Order State_Sajonia,15.512566566467285
+Order State_Chiapas,15.500640869140625
+Order Region_Eastern Asia,15.468525886535645
+Order State_Borgoña-Franco Condado,15.451271057128906
+Order State_Carabobo,15.431157112121582
+Order State_Kentucky,15.420499801635742
+Order State_Bagdad,15.330836296081543
+Order Country_Irak,15.315564155578613
+Order State_Provenza-Alpes-Costa Azul,15.196385383605957
+Type_PAYMENT,15.190155029296875
+Order State_Tabasco,15.166912078857422
+Order State_Murcia,15.096319198608398
+Order State_Atlántida,15.096160888671875
+Order State_Chongqing,15.01789665222168
+Order State_Seúl,14.966804504394531
+Order State_Teherán,14.914484024047852
+Order State_Santa Catarina,14.912708282470703
+Order State_Veracruz,14.761523246765137
+Order State_Bavaria,14.759003639221191
+Order State_Normandía,14.691154479980469
+Order State_Hatay,14.649907112121582
+Order State_Pensilvania,14.647534370422363
+Order State_Calabarzón,14.585193634033203
+Order State_Durango,14.575410842895508
+Order State_Escocia,14.544588088989258
+Order State_Cuscatlán,14.527690887451172
+Order Region_Canada,14.491679191589355
+Order State_Kurdistán,14.4292573928833
+Order State_Kivu del Sur,14.40758228302002
+Order State_Bra?ov,14.39881420135498
+Order Country_Ecuador,14.383976936340332
+Order State_Rajastán,14.34184455871582
+Order State_Auvernia-Ródano-Alpes,14.301831245422363
+Order Country_Israel,14.156771659851074
+Order Country_El Salvador,14.140105247497559
+Order State_Gobolka Woqooyi Galbeed,14.139237403869629
+Order State_Pekín,14.099032402038574
+Order State_Al Bahr al Ahmar,14.082770347595215
+Order State_Estambul,14.062902450561523
+Order State_Delhi,14.024116516113281
+Order State_Vilna,14.008537292480469
+Order State_Córdoba,13.999478340148926
+Order Country_Mozambique,13.993339538574219
+Order State_Illinois,13.97337818145752
+Order State_Buenos Aires (provincia),13.971593856811523
+Order State_Västra Götaland,13.930096626281738
+Order State_Karbala,13.861551284790039
+Order Country_República Democrática del Congo,13.804489135742188
+Order Country_Suecia,13.755942344665527
+Order State_Riau,13.723980903625488
+Order State_Brandenburgo,13.670025825500488
+Order Country_Bélgica,13.634482383728027
+Order State_Lagunes,13.601316452026367
+Order Country_Corea del Sur,13.589005470275879
+Order State_Taranaki,13.575333595275879
+Order State_Finlandia del Sudoeste,13.565494537353516
+Order Region_South of  USA ,13.547667503356934
+Order State_Río Grande del Norte,13.525307655334473
+Order State_Ciudad de Almatý,13.522383689880371
+Order Region_Oceania,13.45012378692627
+Order State_México,13.42589282989502
+Order State_Risaralda,13.354596138000488
+Order Region_North Africa,13.353938102722168
+Order Country_Hungría,13.309370040893555
+Order Country_Chile,13.288775444030762
+Order State_Zulia,13.28845500946045
+Order Region_West of USA ,13.254724502563477
+Order State_Lacio,13.241866111755371
+Order State_Santiago de Chile,13.221778869628906
+Order State_Brest,13.201449394226074
+Order Region_Central America,13.195079803466797
+Order State_Bengala Occidental,13.183796882629395
+Order State_Lombardía,13.154975891113281
+Order State_Cheliábinsk,13.113117218017578
+Order State_Alejandría,13.059310913085938
+Order State_Marche,13.043756484985352
+Order Country_Bielorrusia,13.005655288696289
+Order State_Campania,12.998823165893555
+Order State_Irkutsk,12.986032485961914
+Order State_Zacatecas,12.94786548614502
+Order State_Java Oriental,12.940255165100098
+Order State_Chaco,12.929295539855957
+Order State_Camagüey,12.89482593536377
+Order State_Klaip?da,12.876187324523926
+Order State_Porto,12.865850448608398
+Order State_Nueva Gales del Sur,12.84708309173584
+Order State_Vallée du Bandama,12.845390319824219
+Order State_Renania-Palatinado,12.837169647216797
+Order State_Benguela,12.826455116271973
+Order State_Minas Gerais,12.821924209594727
+Order State_Gy?r,12.809773445129395
+Order State_Indiana,12.794187545776367
+Order State_Magallanes y Antártica Chilena,12.78620719909668
+Order State_Baden-Wurtemberg,12.75151538848877
+Order State_Ivanovo,12.740744590759277
+Order State_Amberes,12.724631309509277
+Order State_Gharbia,12.686829566955566
+Order State_Huila,12.652036666870117
+Order State_Mersin,12.651427268981934
+Order State_Liaoning,12.643467903137207
+Order State_Centro,12.617462158203125
+Order State_Colón,12.616537094116211
+Order State_Chernihiv,12.609281539916992
+Order State_Manawatu-Wanganui,12.538650512695312
+Order State_Assam,12.504037857055664
+Order State_Alsacia-Champaña-Ardenas-Lorena,12.503450393676758
+Order State_Santander,12.47718620300293
+Order Country_Rusia,12.38830852508545
+Order State_Dakar,12.38309383392334
+Order State_Cataluña,12.327554702758789
+Order Region_Southeast Asia,12.321972846984863
+Order Country_Camerún,12.236263275146484
+Order State_Jerusalén,12.221373558044434
+Order State_Languedoc-Rosellón-Mediodía-Pirineos,12.218297004699707
+Order State_Maryland,12.205610275268555
+Order State_Kermanshah,12.126484870910645
+Order State_Madhya Pradesh,12.069522857666016
+Order State_Piauí,12.046509742736816
+Order State_Qina,12.016221046447754
+Order Country_Portugal,12.012738227844238
+Order State_Sind,11.961884498596191
+Order State_Baja California Sur,11.943353652954102
+Order State_Marítima,11.914859771728516
+Order State_Gómel,11.904345512390137
+Order State_Mazovia,11.871855735778809
+Order State_Nínive,11.859193801879883
+Order State_Queensland,11.858028411865234
+Order Country_Turkmenistán,11.767452239990234
+Order State_Sicilia,11.699797630310059
+Order State_Meridional,11.656072616577148
+Order State_Minnesota,11.535704612731934
+Order State_Cienfuegos,11.513349533081055
+Order Country_Paraguay,11.512635231018066
+Order State_Karagandá,11.476234436035156
+Order State_Pernambuco,11.42765998840332
+Order State_Gran Accra,11.417335510253906
+Order State_Ayacucho,11.299376487731934
+Order State_Guárico,11.277674674987793
+Order Country_Bangladés,11.242878913879395
+Order State_Chandigarh,11.23940658569336
+Order Country_Benín,11.177891731262207
+Order Country_Perú,11.116302490234375
+Order State_Matanzas,11.110233306884766
+Order State_Artibonito,11.104076385498047
+Order State_Haryana,11.09327220916748
+Order State_Qazvín,11.084711074829102
+Order Region_West Africa,11.080388069152832
+Order Country_Haití,11.069896697998047
+Order State_Managua,10.998976707458496
+Order State_Ivano-Frankivsk,10.994638442993164
+Order State_Florida,10.972783088684082
+Order Country_Estonia,10.951000213623047
+Order State_Uttarakhand,10.949584007263184
+Order State_Santa Fe,10.931638717651367
+Order State_Maharashtra,10.840888977050781
+Order State_Junín,10.815393447875977
+Order State_Guatemala,10.782776832580566
+Order State_Guyarat,10.6157865524292
+Order State_Vorónezh,10.509713172912598
+Order State_El Cairo,10.49461555480957
+Order State_Suhaj,10.480887413024902
+Order State_Jharkhand,10.419242858886719
+Order State_Norte de Santander,10.357789039611816
+Order State_Bélgorod,10.33740234375
+Order State_Vargas,10.253740310668945
+Order State_Zaporiyia,10.062896728515625
+Order State_Villa Clara,10.008564949035645
+Order State_Pará,9.968782424926758
+Order State_Fromager,9.938161849975586
+Order State_Afyonkarahisar,9.866802215576172
+Order State_Hunan,9.843178749084473
+Market_Africa,9.491666793823242
+Order Country_Brasil,9.39697265625
+Order State_Washington,9.381753921508789
+Order State_Baja California,9.358697891235352
+Market_Europe,9.348647117614746
+Order State_Valle del Cauca,9.329072952270508
+Order State_Santiago del Estero,9.318432807922363
+Order State_Sumatra Septentrional,9.308572769165039
+Order State_Tennessee,9.284852027893066
+Order State_Australia Occidental,9.259310722351074
+Order Country_Panamá,9.099324226379395
+Order State_Jalisco,8.934256553649902
+Order Country_México,8.875923156738281
+Order Country_República Checa,8.863883018493652
+Order Country_Venezuela,8.82511043548584
+Order State_Ras al-Jaima,8.693592071533203
+Order State_Haifa,8.638700485229492
+Order State_Yucatán,8.637804985046387
+Order State_Países del Loira,8.633763313293457
+Order State_Buenos Aires,8.624423027038574
+Order State_Chihuahua,8.572027206420898
+Order Country_Turquía,8.493559837341309
+Order Country_Rumania,8.36766529083252
+Order State_Est,8.338980674743652
+Order Country_Argentina,8.231695175170898
+Order State_Renania del Norte-Westfalia,8.191254615783691
+Order State_Kuala Lumpur,8.089226722717285
+Order Region_Central Africa,7.962696552276611
+Customer Segment_Consumer,7.872629165649414
+Order Country_España,7.857259273529053
+Order State_Antioquía,7.71998929977417
+Order State_Pinar del Río,7.363562107086182
+Order State_Praga,7.313477516174316
+Customer Segment_Corporate,7.311100959777832
+Order State_Békés,7.279044151306152
+Order State_Garb-Chrarda-Beni Hsen,7.264400959014893
+Order Country_Alemania,7.148364067077637
+Order State_Kilis,7.117735385894775
+Order State_Équateur,7.0326080322265625
+Order Region_East Africa,6.9771270751953125
+Order State_Goiás,6.933973789215088
+Order State_Zhytómyr,6.805630207061768
+Order State_Las Tunas,6.7160468101501465
+Order State_Diyarbakir,6.668745040893555
+Order Country_República Dominicana,6.644293308258057
+Order State_Guantánamo,6.439935207366943
+Order State_Baja Sajonia,6.3671956062316895
+Order State_Ciego de Ávila,6.120599746704102
+Order State_Bahía,6.041012287139893
+Order State_Alberta,5.9272308349609375
+Department Name_Footwear,5.772613525390625
+Order State_Nueva Escocia,5.51375150680542
+Order State_Paraná,5.455844402313232
+Order State_Al Jawf,5.4478349685668945
+Customer Segment_Home Office,5.348275661468506
+Order State_Kasai Occidental,5.07094144821167
+Order State_Kinshasa,4.971096992492676
+Order State_Colorado,4.938732624053955
+Order State_Yakarta,4.712482452392578
+Order Country_Ghana,4.711688995361328
+Order State_Columbia británica,4.33491325378418
+Order State_Santiago de Cuba,4.257126808166504
+Order Item Profit Ratio,4.2082109451293945
+Category Name_Cardio Equipment,4.06242036819458
+Category Name_Electronics,3.71989369392395
+Order Item Discount,3.5698485374450684
+Sales per customer,3.5436856746673584
+Product Category Id,3.5166192054748535
+Category Name_Girls' Apparel,3.4104301929473877
+Category Name_Indoor/Outdoor Games,3.392047882080078
+Benefit per order,3.3354034423828125
+Order State_Artemisa,3.2261834144592285
+Order Item Discount Rate,3.1992740631103516
+Order State_São Paulo,3.105304479598999
+Department Name_Fan Shop,2.991227149963379
+Order Item Quantity,2.8156940937042236
+Order Item Product Price,2.682454824447632
+Category Name_Shop By Sport,2.6051907539367676
+Category Name_Women's Apparel,2.5995569229125977
+Department Name_Golf,2.5373573303222656
+Department Name_Apparel,2.371251106262207
+Category Name_Cleats,2.3550479412078857
+Category Name_Men's Footwear,2.2790119647979736
+Category Name_Camping & Hiking,1.9271342754364014
+Product Price,1.7494375705718994
+Order State_Granma,1.490681767463684
+Category Name_Water Sports,0.9360306859016418

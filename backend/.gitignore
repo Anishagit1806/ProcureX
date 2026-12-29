@@ -11,9 +11,11 @@ __pycache__/
 venv/
 .pytest_cache/
 
+
 # Artifacts
 artifacts/models/*
-!artifacts/models/.gitkeep
+!artifacts/models/
+!artifacts/models/**
 artifacts/reports/*
 !artifacts/reports/.gitkeep
 *.keras

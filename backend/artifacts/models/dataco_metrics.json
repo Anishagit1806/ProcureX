@@ -1,0 +1,12 @@
+{
+  "accuracy": 0.6905606027033016,
+  "precision": 0.8352784522597321,
+  "recall": 0.5404145340292911,
+  "f1_score": 0.6562461538461538,
+  "validation_auc": 0.7427875363764926,
+  "best_iteration": 47,
+  "training_rows": 144415,
+  "validation_rows": 36104,
+  "dataset": "DataCo Supply Chain",
+  "prediction_target": "Shipment-Level Late-Delivery Risk"
+}
